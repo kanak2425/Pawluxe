@@ -1,0 +1,6 @@
+{
+  "name": "PawLuxe Pet Spa & Grooming",
+  "description": "Luxury pet grooming salon web application featuring interactive 3D elements, custom booking engine, before & after transformations, and membership plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
